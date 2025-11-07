@@ -8,7 +8,7 @@ Nos comprometemos a:
 
 ***
 
-* **Asociar cada issue a las pull requests** que integren cambios relacionados con ella.
+* **Asociar cada issue a los commits generados que introduzcan cambios relacionados a esta.
 * **Asignar cada issue a los miembros encargados** de desarrollar la Feature, Documento, Bug o Petición de Cambio a los que hagan referencia.
 
 ***
